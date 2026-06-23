@@ -1,0 +1,7 @@
+# Ignore workspace layout and individual tab states
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# System specific files
+.DS_Store
+Thumbs.db
