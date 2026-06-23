@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "6ee4bd72c37aa30b",
+    "type": "split",
+    "children": [
+      {
+        "id": "233d7adcf3d4597c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ac501fa5da4a09a3",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "resources/Captain's Log.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Captain's Log"
+            }
+          },
+          {
+            "id": "02ff5fb68d5c1740",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Adventures/Year 1/Campaign1/Scene 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scene 1"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a5cf9e0ebe614ea5",
+    "type": "split",
+    "children": [
+      {
+        "id": "77323cf498aeff2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f057d6fdb523965e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "80f5eb208257865c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9b56aca33f5b9d17",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 374.5
+  },
+  "right": {
+    "id": "246c8527a4d36704",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb678f04fb3c3203",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0b572041d9a79ec",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Creation Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Creation Notes"
+            }
+          },
+          {
+            "id": "638918cc06d22f3e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Creation Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Creation Notes"
+            }
+          },
+          {
+            "id": "f8abee41fc834c84",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b6ae01d526f56e33",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "962f332a8fcd67fe",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Creation Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Creation Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "f057d6fdb523965e",
+  "lastOpenFiles": [
+    "Star Trek Solo",
+    "Adventures/Year 1/Campaign1/Scene 4.md",
+    "Adventures/Year 1/Campaign1/Scene 3.md",
+    "Adventures/Year 1/Campaign1/Scene 2.md",
+    "Adventures/Year 1/Campaign1/Scene 1.md",
+    "Adventures/Year 1/Campaign1/Act1",
+    "Adventures/Logs/2052.104 - 0800 - Security Log - Supplemental.md",
+    "Characters/V'Livel Midauk.md",
+    "Characters/Rezzul Tella.md",
+    "Characters/Fada Gayo.md",
+    "Characters/Brett Castigan.md",
+    "Characters/London Tannis.md",
+    "Adventures/Logs/2049.91 - 0800 - Personal Log.md",
+    "Adventures/Logs/2051.103 - 2300 - Security Log - Supplemental.md",
+    "Adventures/Logs/2050.103 - 0800 - Security Log.md",
+    "resources/Fada_Gayo.png",
+    "Operations - Security.md",
+    "Characters/Untitled.md",
+    "resources/Brett_Castigan.jpg",
+    "resources/V'Livel_Midauk.jpg",
+    "resources/Rezzul_Tella.png",
+    "Satra Loxley/Satra Loxley Character Sheet.md",
+    "resources/Captain's Log.pdf",
+    "resources/London_Tannis.png",
+    "resources/Satra_Loxley.png",
+    "Satra Loxley/Creation Notes.md",
+    "Satra Loxley/Character Sheet.md",
+    "resources/SatraLoxley.pdf",
+    "resources/London_Tannis.pdf",
+    "Adventures/Year 1/Campaign1/~Metadata.md",
+    "Satra Loxley",
+    "resources",
+    "Characters",
+    "Adventures/Logs",
+    "Adventures/Year 1/Campaign1",
+    "Adventures/Year 1"
+  ]
+}

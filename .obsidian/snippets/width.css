@@ -1,0 +1,4 @@
+/* Set your exact preferred maximum writing width */
+.theme-light, .theme-dark {
+  --file-line-width: 1500px; 
+}
